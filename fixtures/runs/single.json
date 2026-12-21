@@ -1,0 +1,31 @@
+[
+  {
+    "id": 201,
+    "name": "CI",
+    "workflowId": 9,
+    "path": ".github/workflows/ci.yml",
+    "event": "pull_request",
+    "headSha": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "headBranch": "feature/login",
+    "status": "completed",
+    "conclusion": "success",
+    "createdAt": "2026-12-21T11:00:00Z",
+    "runStartedAt": "2026-12-21T11:00:00Z",
+    "updatedAt": "2026-12-21T11:07:00Z",
+    "runAttempt": 1,
+    "htmlUrl": "https://github.com/acme/app/actions/runs/201",
+    "headRepositoryFullName": "acme/app",
+    "repositoryFullName": "acme/app",
+    "pullRequests": [{ "number": 12, "headSha": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb" }],
+    "jobs": [
+      {
+        "id": 3,
+        "name": "test",
+        "status": "completed",
+        "conclusion": "success",
+        "startedAt": "2026-12-21T11:00:10Z",
+        "completedAt": "2026-12-21T11:07:00Z"
+      }
+    ]
+  }
+]

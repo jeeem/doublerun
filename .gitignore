@@ -1,0 +1,11 @@
+# Agent context (local only; do not commit)
+AGENT_CONTEXT.md
+
+# Typical junk
+.DS_Store
+node_modules
+dist
+coverage
+.env
+.env.*
+!.env.example

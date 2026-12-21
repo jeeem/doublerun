@@ -1,0 +1,60 @@
+[
+  {
+    "id": 101,
+    "name": "CI",
+    "workflowId": 9,
+    "path": ".github/workflows/ci.yml",
+    "event": "push",
+    "headSha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "headBranch": "feature/login",
+    "status": "completed",
+    "conclusion": "success",
+    "createdAt": "2026-12-21T10:00:00Z",
+    "runStartedAt": "2026-12-21T10:00:00Z",
+    "updatedAt": "2026-12-21T10:08:00Z",
+    "runAttempt": 1,
+    "htmlUrl": "https://github.com/acme/app/actions/runs/101",
+    "headRepositoryFullName": "acme/app",
+    "repositoryFullName": "acme/app",
+    "pullRequests": [],
+    "jobs": [
+      {
+        "id": 1,
+        "name": "test",
+        "status": "completed",
+        "conclusion": "success",
+        "startedAt": "2026-12-21T10:00:10Z",
+        "completedAt": "2026-12-21T10:08:00Z"
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "name": "CI",
+    "workflowId": 9,
+    "path": ".github/workflows/ci.yml",
+    "event": "pull_request",
+    "headSha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "headBranch": "feature/login",
+    "status": "completed",
+    "conclusion": "success",
+    "createdAt": "2026-12-21T10:00:05Z",
+    "runStartedAt": "2026-12-21T10:00:05Z",
+    "updatedAt": "2026-12-21T10:08:10Z",
+    "runAttempt": 1,
+    "htmlUrl": "https://github.com/acme/app/actions/runs/102",
+    "headRepositoryFullName": "acme/app",
+    "repositoryFullName": "acme/app",
+    "pullRequests": [{ "number": 12, "headSha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa" }],
+    "jobs": [
+      {
+        "id": 2,
+        "name": "test",
+        "status": "completed",
+        "conclusion": "success",
+        "startedAt": "2026-12-21T10:00:12Z",
+        "completedAt": "2026-12-21T10:08:10Z"
+      }
+    ]
+  }
+]

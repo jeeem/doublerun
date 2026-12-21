@@ -1,0 +1,19 @@
+# GitHub App manifest for later registration. Do not register until asked.
+# Docs: https://docs.github.com/en/apps/sharing-github-apps/registering-a-github-app-from-a-manifest
+
+name: DoubleRun
+url: https://github.com/OWNER/doublerun
+hook_attributes:
+  url: https://example.invalid/api/github/webhooks
+  active: true
+redirect_url: https://example.invalid/setup
+public: true
+default_events:
+  - workflow_run
+  - pull_request
+default_permissions:
+  metadata: read
+  contents: read
+  actions: read
+  checks: write
+  pull_requests: read

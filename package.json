@@ -1,0 +1,38 @@
+{
+  "name": "doublerun",
+  "version": "0.0.1",
+  "description": "Find wasted GitHub Actions minutes when one PR commit starts the same workflow twice.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Jimmy Tucker",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeeem/doublerun.git"
+  },
+  "keywords": [
+    "github-app",
+    "github-actions",
+    "workflow",
+    "ci",
+    "wasted-minutes",
+    "doublerun"
+  ],
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test test/*.test.ts",
+    "scan": "node src/cli.ts",
+    "start": "node src/server.ts"
+  },
+  "dependencies": {
+    "@octokit/app": "^16.1.5",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  }
+}
